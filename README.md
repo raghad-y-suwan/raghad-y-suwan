@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Raghad-Suwan/Raghad-Suwan-](https://github.com/Raghad-Suwan/Raghad-Suwan-)
 
-- 📝 I regularly writes on [https://www.linkedin.com/in/raghad-y-suwan/](https://www.linkedin.com/in/raghad-y-suwan/)
+- 📝 I sometimes writes on [https://www.linkedin.com/in/raghad-y-suwan/](https://www.linkedin.com/in/raghad-y-suwan/)
 
 - 📫 How to reach me **raghadsuwan@outlook.com**
 
